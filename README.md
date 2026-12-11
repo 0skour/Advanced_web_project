@@ -56,8 +56,8 @@ Then open http://localhost:5173
 ## Team
 
 - Oscar Dubreuil
-- Name 2
-- Name 3
+- Gaspard Lieske
+- Lucas Galleli
 
 ## Credits
 
